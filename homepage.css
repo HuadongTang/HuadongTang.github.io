@@ -176,3 +176,10 @@ section,.intro{margin-bottom:30px}
 @media(max-width:690px){.profile{text-align:left}.portrait{margin:0}.name{font-size:26px;white-space:normal;margin-bottom:6px}.profile p{margin:0 0 5px;font-size:13px}.links{justify-content:flex-start;margin:6px 0 0;gap:3px 10px;font-size:12px}.news p{grid-template-columns:82px minmax(0,1fr);gap:8px}.news time{font-size:12px}h1{font-size:25px}h2{font-size:22px}nav{font-size:13px}}
 @media(max-width:430px){nav{font-size:12px}.news p{grid-template-columns:77px minmax(0,1fr)}}
 @media print{.news{max-height:none;overflow:visible}}
+
+/* Compact profile: single-line desktop credentials and links. */
+@media(min-width:961px){.layout{grid-template-columns:260px minmax(0,1fr);gap:42px}.profile .links{flex-wrap:nowrap}.profile p{white-space:nowrap}}
+@media(min-width:691px) and (max-width:960px){.layout{grid-template-columns:240px minmax(0,1fr);gap:28px}.profile .links{flex-wrap:nowrap}.profile p{white-space:nowrap}.profile p{font-size:13px}}
+.profile .links{column-gap:0;row-gap:4px;font-size:13px}
+.profile .links a+a::before{content:"·";font-size:inherit;color:var(--muted);display:inline-block;margin:0 7px;pointer-events:none}
+@media(max-width:690px){.profile .links{font-size:12px;flex-wrap:wrap}.profile .links a+a::before{margin:0 5px}.profile p{white-space:normal}}
