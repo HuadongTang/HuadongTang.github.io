@@ -113,3 +113,8 @@ body{font-family:"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI
 @media(max-width:960px){.portrait{width:145px;height:145px}.paper{grid-template-columns:145px minmax(0,1fr);gap:17px}.paper img{height:108px}}
 @media(max-width:690px){.portrait{width:104px;height:104px}.paper{grid-template-columns:135px minmax(0,1fr);gap:15px}.paper img{height:100px}}
 @media(max-width:430px){.paper{grid-template-columns:1fr;gap:14px}.paper img{height:136px}.paper figure{width:210px;max-width:100%}}
+
+/* Research overview and working manuscript treatment. */
+.news{max-height:265px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#b8c6cf #f2f5f7}
+.news p{font-size:13.5px;line-height:1.7}.intro p strong{font-weight:600;color:var(--heading)}
+.current-work>p{font-size:14px;color:#4f606b}.focus-list{border-top:1px solid var(--line)}.focus-list>div{padding:13px 0;border-bottom:1px solid var(--line)}.focus-list h3{font-weight:600;color:var(--heading);font-size:15px;margin:0 0 4px}.focus-list p{font-size:13px;color:#566773;margin:0;line-height:1.65}.working-paper figure span{background:#71828d}.working-paper .venue{font-style:normal}#working-papers{scroll-margin-top:25px}
