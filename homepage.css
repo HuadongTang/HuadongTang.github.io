@@ -71,15 +71,15 @@ footer{font-size:11px;color:var(--muted);border-top:1px solid var(--line);paddin
 @media print{.layout{display:block;padding:0}.profile{position:static}nav,.portrait,footer,.skip{display:none}.paper{break-inside:avoid}.news{max-height:none;overflow:visible}}
 
 /* Image-led research cards and lighter typography */
-body{font-family:"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.72}
-.name,h1,h2,.paper h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600}
+body{font-family:Georgia,"Times New Roman",serif;font-size:15px;line-height:1.72}
+.name,h1,h2,.paper h3{font-family:Georgia,"Times New Roman",serif;font-weight:600}
 .name{font-size:25px;letter-spacing:-.5px}.portrait{width:174px;height:195px;object-position:center 28%}
-.lead{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:21px;font-weight:400}
+.lead{font-family:Georgia,"Times New Roman",serif;font-size:21px;font-weight:400}
 .intro p:not(.lead):not(.eyebrow){font-size:15px;line-height:1.78}
 .research{gap:19px}.research article,.research article:nth-child(n){padding:0;border:0;border-radius:0;background:transparent;display:flex;flex-direction:column}
 .research-media{position:relative;aspect-ratio:16/10;background:#f6f8f9;border-radius:4px;overflow:hidden;margin-bottom:12px;display:grid;place-items:center;color:#84929c;font-size:12px;text-align:center}
 .research-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white}.research-media img[hidden]{display:none}
-.research h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;font-size:17px;line-height:1.35;letter-spacing:0;margin:0 0 6px}.research p{font-size:13px;line-height:1.55;margin:0 0 6px}.research-keywords{font-size:11px;color:#75828b}
+.research h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:17px;line-height:1.35;letter-spacing:0;margin:0 0 6px}.research p{font-size:13px;line-height:1.55;margin:0 0 6px}.research-keywords{font-size:11px;color:#75828b}
 @media(max-width:960px){.portrait{width:145px;height:168px}.name{font-size:23px}.research{gap:12px}}
 @media(max-width:690px){.portrait{width:104px;height:130px}.research{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin;gap:16px}.research article{flex:0 0 min(275px,82%);scroll-snap-align:start}.intro p:not(.lead):not(.eyebrow){font-size:14px}}
 
@@ -96,20 +96,20 @@ body{font-family:"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI
 .paper img{height:133px;box-shadow:0 3px 12px #19344b15;padding:7px;transition:box-shadow .18s}
 .paper figure a:hover img{box-shadow:0 4px 15px #19344b30}
 .paper figure span{left:-5px;top:10px;font-size:10px;font-weight:600;padding:3px 9px;box-shadow:0 2px 5px #183b5420;pointer-events:none}
-.paper h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:17px;font-weight:600;line-height:1.42;color:var(--heading);margin:0 0 7px}
+.paper h3{font-family:Georgia,"Times New Roman",serif;font-size:17px;font-weight:600;line-height:1.42;color:var(--heading);margin:0 0 7px}
 .paper h3 a{color:inherit}
 .paper .authors{font-size:13px;line-height:1.55;margin-bottom:4px;color:#49545d}
 .paper .authors strong{color:#263b4d;font-weight:700}
 .paper .authors sup{font-size:10px;color:#5a7180}
 .paper .venue{font-size:12.5px;line-height:1.55;color:#63717d}
 .paper-actions{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:10px}
-.paper-actions .paper-link,.citation-button,.figure-link{font:500 11px/1.4 "Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin:0;padding:3px 9px;background:#fff;border:1px solid #dce4e8;border-radius:4px;color:var(--link);cursor:pointer}
+.paper-actions .paper-link,.citation-button,.figure-link{font:500 11px/1.4 Georgia,"Times New Roman",serif;margin:0;padding:3px 9px;background:#fff;border:1px solid #dce4e8;border-radius:4px;color:var(--link);cursor:pointer}
 .paper-actions a:hover,.citation-button:hover{background:#f3f7f9;text-decoration:none}
 .citation-button:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 .citation-status{font-size:11px;color:#61766b}
 .year-index{background:transparent;border-left:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;gap:24px;margin:19px 0 24px}
 .year-index a{font-weight:600}
-.year-heading{font-family:"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:19px;color:#687e8d;font-weight:600;margin:25px 0 13px;padding-bottom:9px}
+.year-heading{font-family:Georgia,"Times New Roman",serif;font-size:19px;color:#687e8d;font-weight:600;margin:25px 0 13px;padding-bottom:9px}
 @media(max-width:960px){.portrait{width:145px;height:145px}.paper{grid-template-columns:145px minmax(0,1fr);gap:17px}.paper img{height:108px}}
 @media(max-width:690px){.portrait{width:104px;height:104px}.paper{grid-template-columns:135px minmax(0,1fr);gap:15px}.paper img{height:100px}}
 @media(max-width:430px){.paper{grid-template-columns:1fr;gap:14px}.paper img{height:136px}.paper figure{width:210px;max-width:100%}}
@@ -120,7 +120,7 @@ body{font-family:"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI
 .current-work>p{font-size:14px;color:#4f606b}.focus-list{border-top:1px solid var(--line)}.focus-list>div{padding:13px 0;border-bottom:1px solid var(--line)}.focus-list h3{font-weight:600;color:var(--heading);font-size:15px;margin:0 0 4px}.focus-list p{font-size:13px;color:#566773;margin:0;line-height:1.65}.working-paper figure span{background:#71828d}.working-paper .venue{font-style:normal}#working-papers{scroll-margin-top:25px}
 
 /* Public industry project showcase. */
-.industry-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center;padding:0 0 6px;scroll-margin-top:25px}.industry-photo{margin:0;min-width:0}.industry-photo[hidden]{display:none}.industry-photo:has(img[hidden]){display:none}.industry-photo a{display:block}.industry-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:5px}.industry-photo figcaption{font-size:11px;line-height:1.5;color:var(--muted);margin-top:6px}.industry-details h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:19px;font-weight:600;line-height:1.3;margin-bottom:6px}.project-meta{font-size:12px;color:var(--muted);margin:0 0 10px}.industry-details p:not(.project-meta){font-size:13.5px;line-height:1.65;margin-bottom:9px}.project-role strong{color:var(--heading);font-weight:600}.project-links{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px}.project-page .industry-project{display:block}.project-page .industry-photo{max-width:700px;margin:0 0 20px}.project-page .industry-details h3{font-size:23px}.project-page .industry-details p:not(.project-meta){font-size:15px}.industry-project:has(figure[hidden]){grid-template-columns:1fr}@media(max-width:690px){.industry-project{grid-template-columns:1fr;gap:13px}.industry-photo{max-width:100%}}
+.industry-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;align-items:center;padding:0 0 6px;scroll-margin-top:25px}.industry-photo{margin:0;min-width:0}.industry-photo[hidden]{display:none}.industry-photo:has(img[hidden]){display:none}.industry-photo a{display:block}.industry-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:5px}.industry-photo figcaption{font-size:11px;line-height:1.5;color:var(--muted);margin-top:6px}.industry-details h3{font-family:Georgia,"Times New Roman",serif;font-size:19px;font-weight:600;line-height:1.3;margin-bottom:6px}.project-meta{font-size:12px;color:var(--muted);margin:0 0 10px}.industry-details p:not(.project-meta){font-size:13.5px;line-height:1.65;margin-bottom:9px}.project-role strong{color:var(--heading);font-weight:600}.project-links{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px}.project-page .industry-project{display:block}.project-page .industry-photo{max-width:700px;margin:0 0 20px}.project-page .industry-details h3{font-size:23px}.project-page .industry-details p:not(.project-meta){font-size:15px}.industry-project:has(figure[hidden]){grid-template-columns:1fr}@media(max-width:690px){.industry-project{grid-template-columns:1fr;gap:13px}.industry-photo{max-width:100%}}
 
 /* Keep homepage project thumbnails aligned with publication rows. */
 .industry-section:not(.project-page) .industry-project{grid-template-columns:196px minmax(0,1fr);gap:24px;align-items:center}
@@ -134,3 +134,45 @@ body{font-family:"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI
 
 /* Compact academic CV: institution-first entries, right-aligned dates. */
 .career-entries{border-top:1px solid var(--line)}.career-entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:start;padding:14px 0;border-bottom:1px solid #edf0f2}.career-entry:last-child{border-bottom:0}.career-main{min-width:0}.career-main h3{font-family:inherit;font-size:15px;line-height:1.4;font-weight:650;letter-spacing:0;margin:0 0 3px;color:var(--heading)}.career-main h3 a{color:var(--heading)}.career-main p{font-size:13.5px;line-height:1.6;margin:0;color:#465660}.career-place{color:var(--muted);font-weight:400}.career-date{white-space:nowrap;text-align:right;padding-top:2px;font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted)}.career-main .career-position{font-weight:550;color:#344b5b}.career-main .career-description{margin-top:6px;font-size:13.5px}.career-main .career-extra{margin-top:5px;font-size:12px}.career-main .career-award{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin-top:8px;color:#8b672e;font-size:12px}.career-award strong{font-weight:600}.career-award span{color:var(--muted)}@media(max-width:600px){.career-entry{grid-template-columns:1fr;gap:3px;padding:12px 0}.career-date{grid-row:1;text-align:left;padding:0;font-size:11px}.career-main h3{font-size:14px}}
+
+/* Unified academic typography and restrained hierarchy. */
+body{font:15px/1.7 Georgia,"Times New Roman",serif;color:#333;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.name,.paper h3,.research h3,.industry-details h3,.year-heading,.career-main h3{font-family:Georgia,"Times New Roman",serif;letter-spacing:normal}
+h1{font-size:25px;font-weight:700;line-height:1.3;margin-bottom:16px}
+h2{font-size:23px;font-weight:700;line-height:1.3;margin-bottom:16px}
+h3{font-weight:700}
+nav{font-family:Arial,Helvetica,sans-serif;font-size:14px;margin-bottom:30px}
+nav a[aria-current="page"]{font-weight:600}
+.intro p,.intro p:not(.lead):not(.eyebrow){font-size:15px;line-height:1.7;color:inherit;margin:0 0 10px}
+.intro p strong{font-weight:700;color:inherit}
+section,.intro{margin-bottom:30px}
+.profile{text-align:center}
+.portrait{margin:0 auto 16px}
+.name{font-size:30px;line-height:1.3;font-weight:700;margin-bottom:10px;white-space:nowrap}
+.profile p{font-size:14px;line-height:1.65;max-width:none;margin:0 auto 11px}
+.profile>p:first-of-type{font-weight:400;color:#333}
+.profile .muted{color:#4b4b4b}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin:14px auto 0;padding:0;max-width:none;border:0;font-size:13px}
+.links a{display:inline;white-space:nowrap}
+.links a::before{content:none}
+.news{max-height:310px;padding-right:12px;scrollbar-width:thin;scrollbar-color:#b8c6cf #f0f3f5}
+.news p{grid-template-columns:100px minmax(0,1fr);gap:12px;font-size:14px;line-height:1.65;padding:0;margin:0 0 8px;border:0}
+.news time{font-size:13px;font-weight:700;color:#647780;white-space:nowrap}
+.research h3{font-size:17px;font-weight:700}
+.research p{font-size:13px;line-height:1.6;color:#555}
+.research-keywords{font-size:12px;color:#68747e}
+.paper h3{font-size:16px;font-weight:700;line-height:1.45}
+.paper .authors,.paper .venue{font-size:14px;line-height:1.65}
+.paper figure span{font:700 11px/1.5 Georgia,"Times New Roman",serif}
+.paper-actions .paper-link,.citation-button,.figure-link{font:12px/1.5 Georgia,"Times New Roman",serif}
+.industry-details h3{font-size:17px;font-weight:700}
+.industry-details p:not(.project-meta){font-size:14px;line-height:1.65}
+.project-meta,.project-links{font-size:13px}
+.career-main h3{font-size:16px;font-weight:700}
+.career-main p,.career-main .career-description{font-size:14px;line-height:1.6}
+.career-main .career-position{font-weight:400}
+.career-date{font-size:13px}
+@media(max-width:960px){.name{font-size:25px}}
+@media(max-width:690px){.profile{text-align:left}.portrait{margin:0}.name{font-size:26px;white-space:normal;margin-bottom:6px}.profile p{margin:0 0 5px;font-size:13px}.links{justify-content:flex-start;margin:6px 0 0;gap:3px 10px;font-size:12px}.news p{grid-template-columns:82px minmax(0,1fr);gap:8px}.news time{font-size:12px}h1{font-size:25px}h2{font-size:22px}nav{font-size:13px}}
+@media(max-width:430px){nav{font-size:12px}.news p{grid-template-columns:77px minmax(0,1fr)}}
+@media print{.news{max-height:none;overflow:visible}}
