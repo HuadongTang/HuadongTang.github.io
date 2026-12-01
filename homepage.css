@@ -69,3 +69,16 @@ footer{font-size:11px;color:var(--muted);border-top:1px solid var(--line);paddin
 @media(max-width:430px){.paper{grid-template-columns:1fr;gap:13px}.paper figure{width:210px;max-width:100%}.paper img{height:136px}nav{gap:16px;font-size:12px}dl{grid-template-columns:82px minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.layout{display:block;padding:0}.profile{position:static}nav,.portrait,footer,.skip{display:none}.paper{break-inside:avoid}.news{max-height:none;overflow:visible}}
+
+/* Image-led research cards and lighter typography */
+body{font-family:"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.72}
+.name,h1,h2,.paper h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600}
+.name{font-size:25px;letter-spacing:-.5px}.portrait{width:174px;height:195px;object-position:center 28%}
+.lead{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:21px;font-weight:400}
+.intro p:not(.lead):not(.eyebrow){font-size:15px;line-height:1.78}
+.research{gap:19px}.research article,.research article:nth-child(n){padding:0;border:0;border-radius:0;background:transparent;display:flex;flex-direction:column}
+.research-media{position:relative;aspect-ratio:16/10;background:#f6f8f9;border-radius:4px;overflow:hidden;margin-bottom:12px;display:grid;place-items:center;color:#84929c;font-size:12px;text-align:center}
+.research-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white}.research-media img[hidden]{display:none}
+.research h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;font-size:17px;line-height:1.35;letter-spacing:0;margin:0 0 6px}.research p{font-size:13px;line-height:1.55;margin:0 0 6px}.research-keywords{font-size:11px;color:#75828b}
+@media(max-width:960px){.portrait{width:145px;height:168px}.name{font-size:23px}.research{gap:12px}}
+@media(max-width:690px){.portrait{width:104px;height:130px}.research{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin;gap:16px}.research article{flex:0 0 min(275px,82%);scroll-snap-align:start}.intro p:not(.lead):not(.eyebrow){font-size:14px}}
