@@ -61,7 +61,7 @@ section{margin:0 0 34px}
 .year-heading{border-bottom:1px solid var(--line);padding-bottom:7px;margin-top:28px;scroll-margin-top:25px}
 .topic{border-top:1px solid var(--line);padding-top:16px}
 dl{display:grid;grid-template-columns:115px minmax(0,1fr);gap:8px 14px;font-size:14px}dt{color:var(--muted);font-size:12px}dd{margin:0}
-.visitor{margin-top:38px}.visitor img{display:block;max-width:100%;height:auto;width:340px}
+.visitor{margin-top:38px}.visitor img{display:block;max-width:100%;height:auto;width:590px}
 footer{font-size:11px;color:var(--muted);border-top:1px solid var(--line);padding-top:15px;margin-top:34px}
 .skip{position:absolute;top:-80px;left:10px}.skip:focus{top:10px;z-index:10;background:#fff;padding:8px}
 @media(max-width:960px){.layout{grid-template-columns:190px minmax(0,1fr);gap:38px;padding:36px 25px}.profile{top:36px}.name{font-size:23px}.portrait{width:145px;height:168px}.links{grid-template-columns:1fr;gap:6px}.research{gap:9px}.research article{padding:13px 10px}.research h3{font-size:16px}.paper{grid-template-columns:145px minmax(0,1fr);gap:17px}.paper img{height:108px}}
